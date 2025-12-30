@@ -1,0 +1,72 @@
+.all{
+    background-color: black;
+    width:400px;
+    height: 682px;
+}
+.head{
+    color: orangered;
+    
+}
+.first{
+    width:360px;
+    height: 185px;
+    background-color: white;
+    margin-left: 20px;
+    border: 0px solid white;
+    border-radius:15px ;
+    
+    
+
+}
+.one_flat{
+    height:185;
+    width:80px;
+
+}
+.img{
+    height:185px;
+    width: 80px;
+    float:left;
+}
+.ig{
+    height:185px;
+    width: 80px;
+    float:left;
+
+}
+.second{
+    width:360px;
+    height: 185px;
+    background-color: white;
+    margin-left: 20px;
+    border: 0px solid white;
+    border-radius:15px ;
+    
+
+
+}
+.third{
+    width:360px;
+    height: 185px;
+    background-color: white;
+    margin-left: 20px;
+    border: 0px solid white;
+    border-radius:15px ;
+    
+    
+    
+
+
+}
+.button{
+    background-color: orangered;
+    color: white;
+    height:30px;
+    width:50px ;
+    position: relative;
+    left:20px;
+    top: 10px;
+}
+
+  
+    

@@ -1,0 +1,54 @@
+.all{
+    background-color: black;
+    width:400px;
+    height: 682px;
+}
+.img{
+    width:400px;
+    height:250px;
+}
+.head{
+    color: orangered;
+}
+.headtwo{
+    color: orangered;
+}
+.para{
+    color:white;
+}
+.paratwo{
+    color:white;
+}
+.loc{
+    height: 35px;
+    width: 30px;
+    float: left;
+    position: relative;
+    bottom: 8px;
+}
+.info{
+    padding-left: 30px;
+}
+.conform{
+    background-color:orangered;
+    color:white;
+}
+.back{
+    background-color:orangered;
+    color:white;
+
+}
+.ba{
+    color: white;
+
+}
+.button{
+    position: absolute;
+    left:150px;
+    top: 560px;
+}
+
+    
+
+    
+

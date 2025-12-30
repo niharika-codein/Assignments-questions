@@ -1,0 +1,69 @@
+.title{
+    text-decoration: dashed;
+    text-decoration: underline;
+}
+.shopping{
+    size: small;
+    height: 400px;
+    width:540px
+}
+.select{
+    color: red;
+}
+.a{
+    height: 100px;
+    width: 100px;
+    border-radius: 15px;
+}
+.one{
+    position:relative ;
+    bottom:120px;
+    left: 110px;
+}
+.para{
+    font-size: large;
+}
+.b{
+    height:100px;
+    width:100px;
+    position: relative;
+    bottom: 100px;
+    border-radius: 15px;
+}
+.furniture{
+    position: relative;
+    bottom:215px;
+    left:110px;
+}
+.two{
+   font-size:  large;
+}
+.z{
+    height:100px;
+    width:100px;
+    position: relative;
+    bottom:200px;
+    border-radius: 15px;
+}
+.u{
+    position: relative;
+    left:115px;
+    bottom:325px;
+ }
+ .src{
+    height: 100px;
+    width:100px;
+    border-color: blue;
+    border-radius: 1px;
+    position: relative;
+    bottom: 300px;
+    border-width: 1px;
+ }
+ .div{
+    position: relative;
+    left:115px;
+    bottom:422px;
+
+ }
+
+

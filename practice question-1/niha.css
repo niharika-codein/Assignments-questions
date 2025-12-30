@@ -1,0 +1,11 @@
+.container{
+    display:flex;
+    width:900px;
+    flex-wrap: wrap;
+    column-gap: 10px;
+    margin: 20px;
+}
+.src{
+    margin-right: 50px;
+
+}

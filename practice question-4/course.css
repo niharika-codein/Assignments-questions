@@ -1,0 +1,88 @@
+.one{
+    width:400px;
+    height:200px;
+    background-image:url("https://assets.ccbp.in/frontend/static-website/foundations-bg.png");
+    margin: 0 auto;
+    border-radius:5px;
+    
+
+    
+}
+.one:hover{
+    box-shadow: 10px 10px 10px rgb(143, 137, 137);
+}
+.a{
+    width: 900px;
+    margin:0 auto;
+}
+.two{
+    position:relative;
+    left: 270px;
+
+}
+.para{
+    color: grey;
+}
+.source{
+    size: small;
+    border-color: grey;
+    height: 60px;
+    width: 60px;
+    padding-left: 31px;
+    padding-top: 15px;
+
+}
+.z{
+    border:2px solid #ccc;
+    width:130px ;
+    height:130px;
+    border-radius: 15px;
+    position:relative;
+    left:270px;
+    
+    
+}
+.three{
+    padding-left: 27px;
+    padding-right: 5px;   
+}
+.u{
+    border:2px solid #ccc;
+    width:130px ;
+    height:130px;
+    border-radius: 15px;
+    position:relative;
+    left:430px;
+    bottom: 133px;
+    
+    
+
+
+}
+.x{
+    border:2px solid #ccc;
+    width:130px ;
+    height:130px;
+    border-radius: 15px;
+    position:relative;
+    left:270px;
+    bottom:110px;
+    
+
+}
+.y{
+    border:2px solid #ccc;
+    width:130px ;
+    height:130px;
+    border-radius: 15px;
+    position:relative;
+    left:430px;
+    bottom:243px;
+    
+
+}
+.all{
+    border:15px solid white;
+    width:400px;
+    
+}

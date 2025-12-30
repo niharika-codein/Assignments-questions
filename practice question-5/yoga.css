@@ -1,0 +1,50 @@
+.background{
+    
+    background-image:url("https://assets.ccbp.in/frontend/static-website/yoga-bg.png");
+    
+    background-size: cover;
+    background-color: rgb(180, 131, 68);
+    width: 400px;
+    aspect-ratio: auto 354 / 641;
+    height: 641px;
+}
+
+.blue{
+    color: rgb(59, 59, 143);
+    padding-left: 50px;
+    padding-top: 10px;
+}
+.girl{
+    height: 200px;
+    width: 200px;
+    position: relative;
+    top:210px;
+    left:100px;
+}
+.para{
+    position: absolute;
+    top:500px;
+    left:50px;
+    color:  rgb(59, 59, 143);
+    font-weight: 500;
+}
+.two{
+    color:  rgb(59, 59, 143);
+    font-weight: 500;
+    position: absolute;
+    top:520px;
+    left:160px;
+
+}
+button{
+    background-color: rgb(59, 59, 143); 
+    color: white;
+    position: absolute;
+    top:570px;
+    left:145px;
+}
+.all{
+    position: absolute;
+    left: 490px;
+    
+}
